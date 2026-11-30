@@ -1,0 +1,14 @@
+{
+  "name": "petshopvet4patas",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "npm.cmd run build && npm.cmd start",
+    "test": "npm.cmd run build && node dist/testes.js"
+  },
+  "devDependencies": {
+    "typescript":"5.8.3"
+  }
+}

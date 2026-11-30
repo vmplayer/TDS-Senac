@@ -1,0 +1,8 @@
+# Não tem nada aqui, todos os arquivos que deveriam ser ignorados já são ignorados no .gitignore principal do repositório.
+# Preferi ignorar para não dar confusão no GitHub, mas, deixo aqui comentado o código do arquivo:
+
+# Arquivos do Node.JS
+# node_modules/
+
+# Arquivos do compilador
+# dist/
