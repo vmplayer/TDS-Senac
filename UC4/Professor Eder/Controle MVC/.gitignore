@@ -1,0 +1,5 @@
+# Ignora a pasta que o Node.js gera.
+node_modules/
+
+# Ignora a pasta de arquivos compilados.
+dist/

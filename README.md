@@ -80,6 +80,8 @@ Conceitos avançados de arquitetura de software (POO) usando **TypeScript**.
 * **Repositório de Referência 2:** [Acessar UC4-26-1M](https://github.com/LeoSouzaSenac/UC4-26-1M)
 * **Professor 3:** [Leonardo Barbosa](https://github.com/leoBarbosaSenac)
 * **Repositório de Referência 3:** [Acessar UC4-26-1M](https://github.com/leoBarbosaSenac/UC4-261M)
+* **Professor 4:** [Éder Silva](https://github.com/edersilva1979-source/)
+* **Repositório de Referência 4:** [Acessar UC4-26-1M](https://github.com/edersilva1979-source/UC04-26-1M/tree/main)
 
 #### 📑 [UC5](./UC5) - Analisar Orientações Técnicas (Inglês I)
 Aulas voltadas à autonomia do desenvolvedor para ler, interpretar e compreender documentações oficiais, tratamento de erros em terminais e fóruns técnicos na língua inglesa.

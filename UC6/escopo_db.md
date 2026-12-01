@@ -1,0 +1,8 @@
+| Tabela              | Chaves                                                            | Atributos                                                                                                              |
+| :------------------ | :---------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------- |
+| instituição         |	id_instituicao (PK)                                               | cnpj, razao_social, nome_fantasia, tipo_instituicao, cnes, cidade, uf, ativo, criado_em, atualizado_em, aceite_lgpd_em |
+| usuario             |	id_usuario (PK)                                                   | nome, crm, uf_crm (UNIQUE com crm), especialidade, email (UNIQUE), senha_hash, ativo, criado_em                        |
+| instituicao_usuario |	id_instituicao_usuario (PK), id_instituicao (FK), id_usuario (FK) | perfil (admin, medico), aceite_termo_lgpd_em, ip_aceite, ativo, criado_em (UNIQUE em id_instituicao + id_usuario)      |
+| caso                |	id_caso (PK), id_instituicao_usuario (FK)                         | protocolo (código anônimo para referência), inicio_em, fim_em, status, expira_em (retenção LGPD)                       |
+| mensagem	          | id_mensagem (PK), id_caso (FK), id_regra_traducao (FK opcional)   |	origem (libras_paciente, texto_medico), conteudo_texto (criptografado), confianca_ia (DECIMAL), enviado_em             |
+| modelos_ia	      | id_modelo (PK)                                                    | nome, versao, arquitetura, ativo, criado_em                                                                            |
