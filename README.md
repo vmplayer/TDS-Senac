@@ -69,8 +69,6 @@ Aulas sobre planejamento de banco de dados, desenvolvimento prático utilizando 
 * **Referência:** [UC3](https://leosouzasenac.github.io/UC3-26-1M/)
 * **Atividade:** [Guilda SQL](https://leosouzasenac.github.io/exercicio-banco-de-dados/)
 
-### ⏳ Em Andamento
-
 #### 🧭 [UC4](./UC4) - Programação Orientada a Objetos (POO)
 Conceitos avançados de arquitetura de software (POO) usando **TypeScript**.
 
@@ -83,6 +81,15 @@ Conceitos avançados de arquitetura de software (POO) usando **TypeScript**.
 * **Professor 4:** [Éder Silva](https://github.com/edersilva1979-source/)
 * **Repositório de Referência 4:** [Acessar UC4-26-1M](https://github.com/edersilva1979-source/UC04-26-1M/tree/main)
 
+#### 📓 [UC6](./UC6) Projeto Integrador 1 (PI 1)
+Desenvolvimento de projetos para o mundo e para o portfólio.
+
+* **Página de referência:** [Projeto Integrador](https://leosouzasenac.github.io/PI-26-1M/)
+* **Repositório de referência:** [UC6](https://github.com/LeoSouzaSenac/PI-26-1M)
+* O repositório do projeto do PI ficará **oculto** até a disponibilização de uma versão oficial.
+
+### ⏳ Em Andamento
+
 #### 📑 [UC5](./UC5) - Analisar Orientações Técnicas (Inglês I)
 Aulas voltadas à autonomia do desenvolvedor para ler, interpretar e compreender documentações oficiais, tratamento de erros em terminais e fóruns técnicos na língua inglesa.
 
@@ -91,12 +98,10 @@ Aulas voltadas à autonomia do desenvolvedor para ler, interpretar e compreender
 * **Projeto de jogos desenvolvido pelo [Professor Leonardo](https://github.com/LeoSouzaSenac):** [EduQuest](https://leosouzasenac.github.io/englishQuest/english/index.html)
 * **Projeto de atividades desenvolvido pela [Professora Dalvana](https://github.com/DalvanaRibeiro):** [UC5ToBe](https://senacrs.my.canva.site/uc5tobe)
 
-#### 📓 [UC6](./UC6) Projeto Integrador 1 (PI 1)
-Desenvolvimento de projetos para o mundo e para o portfólio.
+#### [UC10](./UC10) - Versionamento de Código
+Fluxos de trabalho avançados em equipe (Git Flow, Code Review), controle de versões, Git e GitHub.
 
-* **Página de referência:** [Projeto Integrador](https://leosouzasenac.github.io/PI-26-1M/)
-* **Repositório de referência:** [UC6](https://github.com/LeoSouzaSenac/PI-26-1M)
-* O repositório do projeto do PI ficará **oculto** até a disponibilização de uma versão oficial.
+* Mais informações futuramente, a partir do dia **02/12/2026**.
 
 ### 🔮 Próximas UCs
 
@@ -108,7 +113,6 @@ Desenvolvimento de projetos para o mundo e para o portfólio.
 | **UC7** | Elaborar Orientações Técnicas | Escrita técnica, documentações de APIs e relatórios **em inglês (Inglês II)**. |
 | **UC8** | Programação para Desktop | Fundamentos e sintaxe da linguagem **Java**. |
 | **UC9** | Desenvolver Aplicações Desktop | Criação de sistemas de software robustos com interface gráfica em **Java**. |
-| **UC10**| GitHub | Fluxos de trabalho avançados em equipe (Git Flow, Code Review). |
 | **UC11**| Testes (Testar Programas) | Garantia de qualidade por meio de **testes automatizados** e unitários. |
 | **UC12**| Frontend | Construção de **interfaces web modernas** e **responsivas**. |
 | **UC13**| Backend | Desenvolvimento de **APIs**, **rotas**, **regras de negócio** e **servidores**. |
