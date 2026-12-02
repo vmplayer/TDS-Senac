@@ -34,6 +34,7 @@ let estagio = 0
 function enfrentarInimigo() {
     console.clear();
     console.log(`INIMIGO ${inimigos[estagio]}/${inimigos.length + 1}: ${inimigos[estagio].getNome().toUpperCase()}`);
+    console.log("\n[1] - ATACAR\n[2] - USAR HABILIDADE\n[3] - DESISTIR")
     rls.keyInPause('\nPRESSIONE QUALQUER TECLA PARA CONTINUAR...');
     ultimaFrase = '';
     estagio++;
@@ -62,7 +63,7 @@ function verStatus(): void {
 }
 
 const seuZe: Guerreiro = new Guerreiro("Seu Zé", 70, 17, 26);
-const Fredo: Arqueiro = new Arqueiro("Fredo", 80, 17, 18, 10);
+const Fredo: Arqueiro = new Arqueiro("Fredo", 110, 17, 18, 10); // A vida dele vai ficar em 100
 const Samuel: Personagem = new Personagem("Samuel", 60, 15, 16);
 const Diegolas: Personagem = new Personagem("Diegolas", 65, 12, 13);
 
@@ -85,21 +86,5 @@ const inimigos: Inimigo[] = [
 
 let heroiSelecionado: Personagem = seuZe;
 let ultimaFrase: string = "";
-
-if (heroiSelecionado.getHP <= 0) {
-    herois.pop(herois[heroiSelecionado]);
-    console.log(`O herói ${heroiSelecionado.getNome()} foi morto.`)
-    heroiSelecionado = herois[0];
-
-    if (!heroiSelecionado) {
-        "Fim de jogo!";
-        Node.
-    }
-}
-
-if (inimigoSelecionado.getHP <= 0) {
-    inimigos.pop(inimigos[inimigoSelecionado]);
-    console
-}
 
 chamarMenu();

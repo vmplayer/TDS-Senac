@@ -36,7 +36,10 @@ export class Personagem {
                 return true;
 
             case 'vida': // Verificação de vida.
-                return this.hp > 0;
+                if (this.hp < 0) {
+                    this.hp = 0;
+                    return false;
+                }
 
             case 'vidaInicial': // Quando a vida inicial do jogador for definida.
                 if (this.hp > this.maxHP) {
@@ -90,6 +93,12 @@ export class Personagem {
     public addDEF(newValue: number): number {
         this.def += newValue;
         return this.def;
+    }
+
+    receberDano(valor: number) {
+        this.hp -= valor;
+
+        this.verificar('vida')
     }
 
     public causarDano(valor: number, inimigo: Inimigo): void {
