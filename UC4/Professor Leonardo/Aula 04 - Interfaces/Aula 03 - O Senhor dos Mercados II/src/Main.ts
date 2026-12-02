@@ -2,6 +2,7 @@ import * as rls from 'readline-sync';
 import { Personagem } from './Personagem';
 import { Guerreiro } from './Guerreiro';
 import { Arqueiro } from './Arqueiro';
+import { Inimigo } from './Inimigo';
 
 function chamarMenu(): void {
     let executando: boolean = true;
@@ -9,12 +10,12 @@ function chamarMenu(): void {
     while (executando) {
         console.clear();
         console.log(ultimaFrase);
-        console.log(`\n === MENU ===\n[1] - OPÇÃO 1\n[2] - SELECIONAR UM HERÓI\n[3] - VER STATUS\n[4] - FECHAR O JOGO`);
+        console.log(`\n === O SENHOR DOS MERCADOS II ===\n[1] - ENFRENTAR INIMIGO\n[2] - SELECIONAR UM HERÓI\n[3] - VER STATUS\n[4] - FECHAR O JOGO\n\nHERÓI SELECIONADO: ${heroiSelecionado.getNome().toUpperCase()}`);
         const opcao = rls.keyIn('', { limit: '1234' });
 
         switch (opcao) {
             case '1':
-                console.log("Opção 1 selecionada!");
+                enfrentarInimigo()
                 break;
             case '2':
                 selecionarHeroi();
@@ -27,6 +28,15 @@ function chamarMenu(): void {
                 return;
         }
     }
+}
+
+let estagio = 0
+function enfrentarInimigo() {
+    console.clear();
+    console.log(`INIMIGO ${inimigos[estagio]}/${inimigos.length + 1}: ${inimigos[estagio].getNome().toUpperCase()}`);
+    rls.keyInPause('\nPRESSIONE QUALQUER TECLA PARA CONTINUAR...');
+    ultimaFrase = '';
+    estagio++;
 }
 
 function selecionarHeroi(): void {
@@ -63,7 +73,33 @@ const herois: Personagem[] = [
     Diegolas
 ];
 
+const SuperXandao: Inimigo = new Inimigo("Super Xandão", 100, 10, 8);
+const LeoSouzaSenac: Inimigo = new Inimigo("Dono do Senac", 50, 5, 6);
+const BalrogBoleto: Inimigo = new Inimigo("Balrog do Boleto", 100, 20, 10);
+
+const inimigos: Inimigo[] = [
+    SuperXandao,
+    LeoSouzaSenac,
+    BalrogBoleto
+];
+
 let heroiSelecionado: Personagem = seuZe;
 let ultimaFrase: string = "";
+
+if (heroiSelecionado.getHP <= 0) {
+    herois.pop(herois[heroiSelecionado]);
+    console.log(`O herói ${heroiSelecionado.getNome()} foi morto.`)
+    heroiSelecionado = herois[0];
+
+    if (!heroiSelecionado) {
+        "Fim de jogo!";
+        Node.
+    }
+}
+
+if (inimigoSelecionado.getHP <= 0) {
+    inimigos.pop(inimigos[inimigoSelecionado]);
+    console
+}
 
 chamarMenu();

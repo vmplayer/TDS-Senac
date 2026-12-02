@@ -1,7 +1,9 @@
+import { Inimigo } from "./Inimigo";
+
 export class Personagem {
     private nome: string;
     private hp: number;
-    private maxHP: number;
+    private maxHP: number = 100;
     private atk: number;
     private def: number;
 
@@ -10,15 +12,17 @@ export class Personagem {
     constructor (nome: string, hp: number, atk: number, def: number) {
         this.nome = nome;
         this.hp = hp;
-        this.maxHP = 100;
         this.atk = atk;
         this.def = def;
+        
+
+        this.verificar('vidaInicial');
     }
 
-    protected verificar(tipo: string): boolean | void {
+    protected verificar(tipo: string): boolean {
         switch (tipo) {
             case 'dano': // Usar quando o jogador receber dano.
-                if (this.hp < 0) {
+                if (this.hp <= 0) {
                     this.hp = 0;
                     return false;
                 } else {
@@ -28,17 +32,23 @@ export class Personagem {
             case 'cura': // Verificação para quando o jogador for curado.
                 if (this.hp > this.maxHP) {
                     this.hp = this.maxHP;
-                    return true; 
                 }
-
-                break;
+                return true;
 
             case 'vida': // Verificação de vida.
-                if (this.hp <= 0) {
-                    return false;
-                } else {
-                    return true;
+                return this.hp > 0;
+
+            case 'vidaInicial': // Quando a vida inicial do jogador for definida.
+                if (this.hp > this.maxHP) {
+                    this.hp = this.maxHP;
                 }
+                if (this.hp < 0) {
+                    this.hp = 0;
+                }
+                return true;
+
+            default:
+                return false;
         }
     }
 
@@ -54,11 +64,22 @@ export class Personagem {
         return this.hp;
     }
 
+    protected setHP(valor: number): number {
+        this.hp += valor;
+        this.verificar('cura');
+        return this.hp;
+    }
+
     public getMaxHP(): number {
-        return this.maxHP
+        return this.maxHP;
     }
 
     public getATK(): number {
+        return this.atk;
+    }
+
+    public addATK(newValue: number): number {
+        this.atk += newValue;
         return this.atk;
     }
 
@@ -66,17 +87,28 @@ export class Personagem {
         return this.def;
     }
 
-    public causarDano(valor: number): void {
-        if (this.verificar('dano') === true) {
-            this.hp -= valor;
-        } else {
-            console.log("O personagem está morto e não pode atacar.")
+    public addDEF(newValue: number): number {
+        this.def += newValue;
+        return this.def;
+    }
+
+    public causarDano(valor: number, inimigo: Inimigo): void {
+        if (!this.verificar('vida')) {
+            console.log("O personagem está morto e não pode atacar.");
+            return;
         }
+
+        if (valor <= 0) {
+            console.log("O seu ataque falhou.");
+            return;
+        }
+
+        inimigo.getDamage(valor);
     }
 
     public curar(valor: number): void {
         this.hp += valor;
-        this.verificar('cura')
+        this.verificar('cura');
     }
 
     public atacar(valor: number, inimigo: Personagem): void {
@@ -84,16 +116,21 @@ export class Personagem {
             if (inimigo.verificar('vida') === true) {
                 if (this.atk > inimigo.def) {
                     let dano = this.atk - inimigo.def;
-                    inimigo.hp -= dano;
-                    console.log(`Sucesso! O ataque causou ${dano} de dano!`)
+                    inimigo.getDamage(dano);
+                    console.log(`Sucesso! O ataque causou ${dano} de dano!`);
                 } else {
-                    console.log("O seu ataque falhou.")
+                    console.log("O seu ataque falhou.");
                 }
             } else {
                 console.log("Você não pode atacar um inimigo que já está derrotado.");
             }
         } else {
-            console.log("Você não pode atacar se já está morto.")
+            console.log("Você não pode atacar se já está morto.");
         }
+    }
+
+    public getDamage(valor: number): void {
+        this.hp -= valor;
+        this.verificar('dano');
     }
 }

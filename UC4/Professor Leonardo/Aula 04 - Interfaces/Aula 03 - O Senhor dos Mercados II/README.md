@@ -1,0 +1,1 @@
+# PERAI NAO TA PRONTO AINDA NAO, DÁ UMA ENROLADA AI (se quiser (por favor 😭))
