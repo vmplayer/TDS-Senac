@@ -30,12 +30,21 @@ function chamarMenu(): void {
     }
 }
 
-let estagio = 0
-function enfrentarInimigo() {
-    console.clear();
-    console.log(`INIMIGO ${inimigos[estagio]}/${inimigos.length + 1}: ${inimigos[estagio].getNome().toUpperCase()}`);
-    console.log("\n[1] - ATACAR\n[2] - USAR HABILIDADE\n[3] - DESISTIR")
-    rls.keyInPause('\nPRESSIONE QUALQUER TECLA PARA CONTINUAR...');
+let estagio: number = 0
+function enfrentarInimigo(): string | void {
+    while (true) {
+        console.clear();
+        console.log(`INIMIGO ${inimigos[estagio]}/${inimigos.length + 1}: ${inimigos[estagio].getNome().toUpperCase()}`);
+        console.log("\n[1] - ATACAR\n[2] - USAR HABILIDADE\n[3] - DESISTIR")
+        let optIni = rls.keyIn('', { limit: '123' });
+        switch (optIni) {
+            case '1':
+                heroiSelecionado.atacar(inimigos[estagio] as unknown as Personagem);
+                break;
+            case '2':
+                heroiSelecionado.defHabilidade()
+        }
+    }
     ultimaFrase = '';
     estagio++;
 }

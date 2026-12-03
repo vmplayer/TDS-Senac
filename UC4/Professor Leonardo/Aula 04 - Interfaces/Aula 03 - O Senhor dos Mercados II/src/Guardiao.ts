@@ -1,3 +1,4 @@
+import { Inimigo } from "./Inimigo";
 import { Curavel } from "./interfaces/Curavel";
 import { HabilidadeEspecial } from "./interfaces/HabilidadeEspecial";
 import { Personagem } from "./Personagem";
@@ -7,13 +8,14 @@ export class Guardiao extends Personagem implements Curavel, HabilidadeEspecial 
 
     constructor (nome: string, hp: number, atk: number, def: number, cura: number) {
         super(nome, hp, atk, def);
-        
         this.cura = cura;
-        this.defHabilidade(2)
+        
+        this.cura += 2;
     }
 
-    defHabilidade(habilidade: number): number {
-        this.cura += habilidade;
+    defHabilidade(valor: number, inimigo?: Inimigo): number {
+        this.curar(valor);
+
         return this.cura;
     }
 

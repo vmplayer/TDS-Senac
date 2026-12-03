@@ -1,3 +1,5 @@
+import { Inimigo } from "../Inimigo";
+
 export interface HabilidadeEspecial {
-    defHabilidade(habilidade: number): number;
+    defHabilidade(valor: number, inimigo?: Inimigo): number;
 }

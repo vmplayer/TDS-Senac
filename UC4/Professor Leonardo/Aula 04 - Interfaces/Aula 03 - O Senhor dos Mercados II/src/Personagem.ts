@@ -1,6 +1,9 @@
 import { Inimigo } from "./Inimigo";
 
 export class Personagem {
+    defHabilidade() {
+        throw new Error('Method not implemented.');
+    }
     private nome: string;
     private hp: number;
     private maxHP: number = 100;
@@ -86,6 +89,11 @@ export class Personagem {
         return this.atk;
     }
 
+    public rmATK(newValue: number): number {
+        this.atk -= newValue;
+        return this.atk;
+    }
+
     public getDEF(): number {
         return this.def;
     }
@@ -120,7 +128,7 @@ export class Personagem {
         this.verificar('cura');
     }
 
-    public atacar(valor: number, inimigo: Personagem): void {
+    public atacar(inimigo: Personagem): void {
         if (this.verificar('vida') === true) {
             if (inimigo.verificar('vida') === true) {
                 if (this.atk > inimigo.def) {
@@ -141,5 +149,13 @@ export class Personagem {
     public getDamage(valor: number): void {
         this.hp -= valor;
         this.verificar('dano');
+    }
+
+    defHabilidade(valor: number, inimigo: Inimigo): number {
+        this.addATK(valor);
+        this.atacar(inimigo as unknown as Personagem);
+        this.rmATK(valor);
+
+        return this.getATK();
     }
 }

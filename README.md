@@ -24,6 +24,7 @@ Para facilitar a navegação, as aulas e projetos estão organizados diretamente
 ├── UC4/                  # Lógica de Programação Orientada a Objetos (POO - TypeScript)
 ├── UC5/                  # Analisar Orientações Técnicas (Documentação & Inglês Técnico)
 ├── UC6/                  # Projeto Integrador I - Planejamento
+├── UC10/                 # Versionamento de código, Git, GitHub.
 └── README.md             # Documentação do repositório
 ```
 
@@ -82,7 +83,7 @@ Conceitos avançados de arquitetura de software (POO) usando **TypeScript**.
 * **Repositório de Referência 4:** [Acessar UC4-26-1M](https://github.com/edersilva1979-source/UC04-26-1M/tree/main)
 
 #### 📓 [UC6](./UC6) Projeto Integrador 1 (PI 1)
-Desenvolvimento de projetos para o mundo e para o portfólio.
+Planejamento da aplicação **MedLibras: Transformando a Tecnologia em Comunicação.**
 
 * **Página de referência:** [Projeto Integrador](https://leosouzasenac.github.io/PI-26-1M/)
 * **Repositório de referência:** [UC6](https://github.com/LeoSouzaSenac/PI-26-1M)
@@ -98,7 +99,7 @@ Aulas voltadas à autonomia do desenvolvedor para ler, interpretar e compreender
 * **Projeto de jogos desenvolvido pelo [Professor Leonardo](https://github.com/LeoSouzaSenac):** [EduQuest](https://leosouzasenac.github.io/englishQuest/english/index.html)
 * **Projeto de atividades desenvolvido pela [Professora Dalvana](https://github.com/DalvanaRibeiro):** [UC5ToBe](https://senacrs.my.canva.site/uc5tobe)
 
-#### [UC10](./UC10) - Versionamento de Código
+#### 🕔 [UC10](./UC10) - Versionamento de Código
 Fluxos de trabalho avançados em equipe (Git Flow, Code Review), controle de versões, Git e GitHub.
 
 * Mais informações futuramente, a partir do dia **02/12/2026**.
