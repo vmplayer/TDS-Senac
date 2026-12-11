@@ -39,6 +39,10 @@ export class Personagem {
         return this.hp;
     }
 
+    public restaurarVida(): void {
+        this.hp = this.hpMax;
+    }
+
     protected receberDano(valor: number): number {
         if (valor <= 0) {
             return this.hp;
@@ -70,19 +74,12 @@ export class Personagem {
     }
 
     public atacar(inimigo: Personagem): number {
-        const dano: number = this.atk - inimigo.def;
-
-        if (dano > 0) {
-            inimigo.receberDano(dano);
-            return dano;
+        if (!this.estaVivo() || inimigo.getHp() <= 0) {
+            return 0;
         }
 
-        if (dano < 0) {
-            const revide = Math.abs(dano);
-            this.receberDano(revide);
-            return revide;
-        }
-
-        return 0;
+        const dano = Math.max(1, this.atk - Math.floor(inimigo.def / 2));
+        inimigo.receberDano(dano);
+        return dano;
     }
 }
