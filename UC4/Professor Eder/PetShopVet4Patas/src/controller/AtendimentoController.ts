@@ -48,4 +48,59 @@ export class AtendimentoController {
 
         return this.veterinario;
     }
+
+    public cadastrarServico(
+        id: number,
+        descricao: string,
+        valor: number,
+        duracaoMinutos: number
+    ): Servico | null {
+        if (valor <= 0) return null;
+
+        if (duracaoMinutos <= 0) return null;
+
+        if (descricao.length <= 0) return null;
+
+        this.servico = new Servico(id, descricao, valor, duracaoMinutos);
+        return this.servico;
+    }
+
+    realizarAtendimento(
+        id: number,
+        dataAtendimento: string,
+        observacoes: string
+    ): Atendimento | null {
+        if (!this.cliente || !this.animal || !this.veterinario || !this.servico) return null;
+
+        this.atendimento = new Atendimento(id, this.cliente, this.animal, this.veterinario, this.servico, dataAtendimento, observacoes);
+        return this.atendimento;
+    }
+
+    finalizarAtendimento(): boolean {
+        return this.atendimento?.finalizar() ?? false;
+    }
+
+    cancelarAtendimento(): boolean {
+        return this.atendimento?.cancelar() ?? false;
+    }
+
+    obterCliente(): Cliente | null {
+        return this.cliente;
+    }
+
+    obterAnimal(): Animal | null {
+        return this.animal;
+    }
+
+    obterVeterinario(): Veterinario | null {
+        return this.veterinario;
+    }
+
+    obterServico(): Servico | null {
+        return this.servico;
+    }
+
+    obterAtendimento(): Atendimento | null {
+        return this.atendimento;
+    }
 }
