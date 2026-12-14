@@ -100,9 +100,10 @@ Aulas voltadas à autonomia do desenvolvedor para ler, interpretar e compreender
 * **Projeto de atividades desenvolvido pela [Professora Dalvana](https://github.com/DalvanaRibeiro):** [UC5ToBe](https://senacrs.my.canva.site/uc5tobe)
 
 #### 🕔 [UC10](./UC10) - Versionamento de Código
-Fluxos de trabalho avançados em equipe (Git Flow, Code Review), controle de versões, Git e GitHub.
+Fluxos de trabalho avançados em equipe (Git Flow, Code Review), controle de versões, branches, Git e GitHub.
 
-* Mais informações futuramente, a partir do dia **02/12/2026**.
+* **Professor:** [Éder Silva](https://github.com/edersilva1979-source/)
+* **Repositório de referência:** [UC10-26-1M](https://github.com/edersilva1979-source/UC10-26-1M)
 
 ### 🔮 Próximas UCs
 
