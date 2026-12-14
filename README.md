@@ -1,4 +1,4 @@
-# 🚀 Técnico em Desenvolvimento de Sistemas (TDS)
+# Técnico em Desenvolvimento de Sistemas (TDS)
 
 ![Status](https://img.shields.io/badge/Status-Em%20Andamento-success?style=for-the-badge)
 ![valdircoml](https://img.shields.io/badge/valdircoml-LINKEDIN-0a66c2?style=for-the-badge)
